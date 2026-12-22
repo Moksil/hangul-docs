@@ -1,0 +1,9 @@
+{
+  "name": "hangul-docs",
+  "version": "0.1.0",
+  "description": "한글 보고서 모양의 A4 HTML 만들기(report), 그 HTML을 HWPX로 옮기기(hwpx), HWP·HWPX·PDF·DOCX·XLSX를 마크다운으로 읽기(read) 스킬",
+  "author": {
+    "name": "Moksil"
+  },
+  "license": "MIT"
+}
