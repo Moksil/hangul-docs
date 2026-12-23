@@ -1,0 +1,7 @@
+{
+  "name": "hangul-docs-kordoc",
+  "private": true,
+  "dependencies": {
+    "kordoc": "4.26.3"
+  }
+}
