@@ -1,6 +1,6 @@
 ---
 name: hwpx
-description: report 스킬로 만든 한글풍 A4 HTML 보고서를 HWPX(한글 파일)로 옮기고, 거꾸로 읽어 빠진 글이 없는지 확인한다. 흐름도(svg.seq)와 그림(.fig)은 크롬으로 찍어 PNG로 넣는다. 쓸 때: report HTML을 "HWPX로", "한글 파일로", "hwp로" 달라고 할 때. report 꼴이 아닌 HTML(웹 페이지 등)은 옮기지 못한다.
+description: 'report 스킬로 만든 한글풍 A4 HTML 보고서를 HWPX(한글 파일)로 옮기고, 거꾸로 읽어 빠진 글이 없는지 확인한다. 흐름도(svg.seq)와 그림(.fig)은 크롬으로 찍어 PNG로 넣는다. 쓸 때: report HTML을 "HWPX로", "한글 파일로", "hwp로" 달라고 할 때. report 꼴이 아닌 HTML(웹 페이지 등)은 옮기지 못한다.'
 ---
 
 # HTML → HWPX

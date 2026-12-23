@@ -1,6 +1,6 @@
 ---
 name: read
-description: HWP·HWPX·PDF·DOCX·XLSX(와 이미지 OCR) 문서를 kordoc으로 마크다운으로 바꿔 읽는다. 표는 마크다운 표로, 칸 합치기(rowspan)는 HTML 표로 살린다. 쓸 때: 한글 파일(.hwp·.hwpx)이나 오피스·PDF 문서를 읽고 요약·인용·대조할 때.
+description: 'HWP·HWPX·PDF·DOCX·XLSX(와 이미지 OCR) 문서를 kordoc으로 마크다운으로 바꿔 읽는다. 표는 마크다운 표로, 칸 합치기(rowspan)는 HTML 표로 살린다. 쓸 때: 한글 파일(.hwp·.hwpx)이나 오피스·PDF 문서를 읽고 요약·인용·대조할 때.'
 ---
 
 # 문서 읽기(kordoc)

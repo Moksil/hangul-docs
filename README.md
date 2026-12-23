@@ -42,10 +42,24 @@ npm install -g --prefix "$HOME\.local" kordoc@4.26.3
 
 ## 설치
 
-저장소를 받은 폴더를 바로 불러올 수 있습니다.
+Claude Code 2.1.275 이상에서 한 줄로 설치합니다.
+
+```
+/plugin install hangul-docs --marketplace Moksil/hangul-docs
+```
+
+그보다 낮은 버전에서는 두 줄로 나눠 칩니다.
+
+```
+/plugin marketplace add Moksil/hangul-docs
+/plugin install hangul-docs@hangul-docs
+```
+
+설치한 뒤 `/reload-plugins`를 치거나 Claude Code를 새로 열면 쓸 수 있습니다. 새 버전은 자동으로 받지 않습니다. `/plugin`의 Marketplaces 탭에서 자동 업데이트를 켜거나, 터미널에서 이렇게 받습니다.
 
 ```bash
-claude --plugin-dir ./hangul-docs
+claude plugin marketplace update hangul-docs
+claude plugin update hangul-docs@hangul-docs
 ```
 
 ## 데이터와 외부 통신

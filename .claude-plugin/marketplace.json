@@ -1,0 +1,14 @@
+{
+  "name": "hangul-docs",
+  "description": "한글(HWP) 문서를 읽고 만드는 Claude Code 플러그인",
+  "owner": {
+    "name": "Moksil"
+  },
+  "plugins": [
+    {
+      "name": "hangul-docs",
+      "source": "./",
+      "description": "한글 보고서 모양의 A4 HTML 만들기, 그 HTML을 HWPX로 옮기기, HWP·HWPX·PDF·DOCX·XLSX를 마크다운으로 읽기"
+    }
+  ]
+}
